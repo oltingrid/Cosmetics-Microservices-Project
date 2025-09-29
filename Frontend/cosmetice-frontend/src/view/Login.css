@@ -1,0 +1,85 @@
+/* Reset box-sizing everywhere */
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #ffe6f0;
+}
+
+/* Login panel styling */
+.login-container {
+  max-width: 520px;
+  width: 90%;
+  margin: 100px auto;
+  padding: 40px 30px;
+  background-color: #ffe6f0;
+  border-radius: 20px;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.2);
+}
+
+/* Heading styling */
+.login-container h2 {
+  text-align: center;
+  color: #d1006c;
+  margin-bottom: 30px;
+  font-size: 2em;
+  font-weight: 700;
+}
+
+/* Input fields styling */
+.login-container input {
+  width: 100%;
+  padding: 16px;
+  margin: 18px 0;
+  border: 1px solid #d1006c;
+  border-radius: 10px;
+  font-size: 1em;
+  font-family: inherit;
+  line-height: 1.4;
+  background-color: #fff;
+  transition: border-color 0.3s, box-shadow 0.3s;
+
+}
+
+.login-container input:focus {
+  border-color: #d1006c;
+  box-shadow: 0 0 4px #d1006c55;
+  outline: none;
+}
+
+/* Button styling */
+.login-container button {
+  width: 100%;
+  padding: 16px;
+  background-color: #d1006c;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 1em;
+  font-weight: 600;
+  transition: background-color 0.3s, box-shadow 0.3s;
+}
+
+.login-container button:hover {
+  background-color: #a00057;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+/* Error message styling */
+.error {
+  color: #d32f2f;
+  text-align: center;
+  margin-top: 10px;
+  font-size: 0.95em;
+}
+
+.login-container input[type="text"] {
+  width: 99%;    /* make it wider than the container */
+  margin-left: -1.0%; /* center it by shifting left half of the extra */
+  height: 58px;
+  border: 1px solid #d1006c;
+}

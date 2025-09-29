@@ -1,0 +1,60 @@
+.admin-page {
+  padding: 20px;
+  font-family: Arial, sans-serif;
+}
+
+h2 {
+  text-align: center;
+  color: #d10072;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 20px auto;
+  background-color: #fff;
+  box-shadow: 0 0 8px #f7c5d8;
+}
+
+th, td {
+  border: 1px solid #f0a1c1;
+  padding: 10px;
+  text-align: center;
+}
+
+th {
+  background-color: #f7c5d8;
+  color: #d10072;
+}
+
+button {
+  background-color: #d10072;
+  color: white;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+  margin: 4px;
+  font-weight: bold;
+}
+
+button:hover {
+  background-color: #b80063;
+}
+
+input {
+  padding: 6px 10px;
+  border: 1px solid #d10072;
+  border-radius: 4px;
+  margin: 4px;
+}
+
+.filter-bar {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.error {
+  color: red;
+  text-align: center;
+}

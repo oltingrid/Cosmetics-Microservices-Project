@@ -1,0 +1,16 @@
+.logout-button {
+  background-color: #d10072;
+  color: white;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+  margin: 4px;
+  transition: background-color 0.3s, box-shadow 0.3s;
+}
+
+.logout-button:hover {
+  background-color: #b80063;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+}
